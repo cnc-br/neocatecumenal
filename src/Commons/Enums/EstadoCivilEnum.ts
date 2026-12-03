@@ -1,5 +1,7 @@
 export enum EstadoCivilEnum {
   SOLTEIRO = "SOLTEIRO",
   CASADO = "CASADO",
-  VIUVO = "VIUVO"
+  VIUVO = "VIUVO",
+  DIVORCIADO = "DIVORCIADO",
+  NAO_INFORMADO = "NAO_INFORMADO"
 }
