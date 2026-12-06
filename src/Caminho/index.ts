@@ -16,6 +16,7 @@ import ComunidadeEtapa from "./ComunidadeEtapa";
 import Etapa from "./Etapa";
 import PessoaContato from "./PessoaContato";
 import ComunidadeCarisma from "./ComunidadeCarisma";
+import PessoaVisitante from "./PessoaVisitante";
 
 export {
   CarismaEquipe,
@@ -28,6 +29,7 @@ export {
   Pessoa,
   PessoaConjugue,
   PessoaContato,
+  PessoaVisitante,
   Paroquia,
   MacroRegiao,
   Setor,
