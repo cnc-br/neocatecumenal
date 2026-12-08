@@ -17,6 +17,8 @@ import Etapa from "./Etapa";
 import PessoaContato from "./PessoaContato";
 import ComunidadeCarisma from "./ComunidadeCarisma";
 import PessoaVisitante from "./PessoaVisitante";
+import Padre from "./Presbitero";
+import Bispo from "./Bispo";
 
 export {
   CarismaEquipe,
@@ -38,4 +40,6 @@ export {
   ComunidadeEtapa,
   Equipe,
   Etapa,
+  Bispo,
+  Padre,
 };

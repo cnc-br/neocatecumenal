@@ -1,4 +1,5 @@
 import { TipoDiocese } from "../Configuracao";
+import Bispo from "./Bispo";
 import Endereco from "./Endereco";
 
 export default interface Diocese {
@@ -7,4 +8,5 @@ export default interface Diocese {
   tipoDiocese: TipoDiocese;
   endereco: Endereco;
   observacao?: string;
+  bispos?: Bispo[];
 }

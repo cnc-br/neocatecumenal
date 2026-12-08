@@ -1,6 +1,7 @@
 import Comunidade from "./Comunidade";
 import Diocese from "./Diocese";
 import Endereco from "./Endereco";
+import Presbitero from "./Presbitero";
 import Setor from "./Setor";
 
 export default interface Paroquia {
@@ -11,4 +12,5 @@ export default interface Paroquia {
   setor: Setor;
   comunidades?: Comunidade[];
   observacao?: string;
+  presbiteros?: Presbitero[];
 }
