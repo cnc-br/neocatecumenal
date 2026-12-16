@@ -1,5 +1,5 @@
 export enum ParteEtapaEnum {
-  PRE_CATECUMENATO = "pre_catecumenato",
-  CATECUMENATO = "catecumenato",
-  ELEICAO = "eleicao",
+  PRE_CATECUMENATO = "PRE_CATECUMENATO",
+  CATECUMENATO = "CATECUMENATO",
+  ELEICAO = "ELEICAO",
 }
