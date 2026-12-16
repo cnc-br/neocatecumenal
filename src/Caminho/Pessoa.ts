@@ -1,5 +1,5 @@
 import Endereco from "./Endereco";
-import PessoaConjugue from "./PessoaConjugue";
+import PessoaConjuge from "./PessoaConjuge";
 import SituacaoReligiosa from "../Configuracao/SituacaoReligiosa";
 import { Carisma } from "../Configuracao";
 import Comunidade from "./Comunidade";
@@ -19,7 +19,7 @@ export default interface Pessoa {
   estadoCivil: string;
   escolaridade: string;
   enderecos?: Endereco[];
-  conjugue?: PessoaConjugue;
+  conjuge?: PessoaConjuge;
   contatos?: PessoaContato[];
   situacaoReligiosa: SituacaoReligiosa;
   carismas?: Carisma[];

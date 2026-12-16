@@ -5,7 +5,7 @@ import Estado from "./Estado";
 import Pais from "./Pais";
 import Paroquia from "./Paroquia";
 import Pessoa from "./Pessoa";
-import PessoaConjugue from "./PessoaConjugue";
+import PessoaConjuge from "./PessoaConjuge";
 import MacroRegiao from "./MacroRegiao";
 import Setor from "./Setor";
 import Regiao from "./Regiao";
@@ -17,7 +17,7 @@ import Etapa from "./Etapa";
 import PessoaContato from "./PessoaContato";
 import ComunidadeCarisma from "./ComunidadeCarisma";
 import PessoaVisitante from "./PessoaVisitante";
-import Padre from "./Presbitero";
+import Presbitero from "./Presbitero";
 import Bispo from "./Bispo";
 
 export {
@@ -29,7 +29,7 @@ export {
   Estado,
   Pais,
   Pessoa,
-  PessoaConjugue,
+  PessoaConjuge,
   PessoaContato,
   PessoaVisitante,
   Paroquia,
@@ -41,5 +41,5 @@ export {
   Equipe,
   Etapa,
   Bispo,
-  Padre,
+  Presbitero,
 };

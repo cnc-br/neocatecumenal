@@ -9,7 +9,7 @@ export default interface ComunidadeCarisma {
     externalId: string;
     nome: string;
     casal: boolean;
-    conjugue?: {
+    conjuge?: {
       id: number;
       nome: string;
       externalId: string;

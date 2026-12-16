@@ -5,6 +5,7 @@ import { TipoCarismaEnum } from "./TipoCarismaEnum";
 import { FuncaoParoquialPresbiteroEnum } from "./FuncaoParoquialPresbiteroEnum";
 import { TituloEclesialBispoEnum } from "./TituloEclesialBispoEnum";
 import { TipoTelefoneEnum } from "./TipoTelefoneEnum";
+import { ParteEtapaEnum } from "./ParteEtapaEnum";
 
 export {
   EstadoCivilEnum,
@@ -14,4 +15,5 @@ export {
   FuncaoParoquialPresbiteroEnum,
   TituloEclesialBispoEnum,
   TipoTelefoneEnum,
+  ParteEtapaEnum,
 };

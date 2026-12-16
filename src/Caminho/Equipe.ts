@@ -1,4 +1,5 @@
 import { TipoEquipe } from "../Configuracao";
+import Paroquia from "./Paroquia";
 import Pessoa from "./Pessoa";
 
 export default interface Equipe {
@@ -9,4 +10,5 @@ export default interface Equipe {
   observacao?: string;
   createdAt: Date;
   updatedAt: Date;
+  paroquias: Paroquia[];
 }

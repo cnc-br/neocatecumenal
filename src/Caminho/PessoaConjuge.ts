@@ -1,4 +1,4 @@
-export default interface PessoaConjugue {
+export default interface PessoaConjuge {
   id: number;
   nome: string;
   externalId: string;
